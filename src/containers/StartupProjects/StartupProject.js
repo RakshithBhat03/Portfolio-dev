@@ -48,7 +48,13 @@ export default function StartupProject() {
                       <img
                         src={project.image}
                         alt={project.projectName}
-                        className="card-image"
+                        className={
+                          project.projectName === "NBA Scores"
+                            ? "card-image card-image-nba-scores"
+                            : project.projectName === "Excitel Dashboard"
+                            ? "card-image card-image-excitel-dashboard"
+                            : "card-image"
+                        }
                       ></img>
                     </div>
                   ) : null}
@@ -58,6 +64,15 @@ export default function StartupProject() {
                     >
                       {project.projectName}
                     </h5>
+                    {project.projectType ? (
+                      <p
+                        className={
+                          isDark ? "dark-mode project-type" : "project-type"
+                        }
+                      >
+                        {project.projectType}
+                      </p>
+                    ) : null}
                     <p
                       className={
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
