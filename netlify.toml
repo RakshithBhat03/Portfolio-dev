@@ -1,0 +1,3 @@
+[build.environment]
+  # The GitHub username is public portfolio metadata, not a secret.
+  SECRETS_SCAN_OMIT_KEYS = "GITHUB_USERNAME"
