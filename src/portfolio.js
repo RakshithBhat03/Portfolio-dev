@@ -23,7 +23,7 @@ const greeting = {
   username: "Rakshith Bhat",
   title: "Hi, I'm Rakshith",
   subTitle: emoji(
-    "Full Stack Engineer expert in TypeScript/React and Node.js. Proven track record of building scalable, AI-integrated web apps and real-time features on AWS."
+    "Full-Stack Developer with 4.5 years of experience building scalable web applications and AI-powered solutions using React, Angular, Node.js, and Python. Experienced in agentic AI workflows, RAG pipelines, LLM integrations, real-time features, and AWS cloud services, from architecture through end-to-end product delivery."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1qK6zx8-EJUBlBDQnftLF6V3F238SdPof/view?usp=sharing",
@@ -44,16 +44,19 @@ const socialMediaLinks = {
 const skillsSection = {
   title: "What I do",
   subTitle:
-    "FULL STACK DEVELOPER BUILDING SCALABLE WEB APPS WITH AI INTEGRATION",
+    "FULL-STACK DEVELOPER WITH EXPERTISE IN AI-POWERED SOLUTIONS AND SCALABLE WEB APPLICATIONS",
   skills: [
     emoji(
-      "⚡ Build responsive, interactive front-end interfaces with React, TypeScript and modern CSS frameworks"
+      "⚡ Build scalable web applications with React, Angular, Node.js, and modern JavaScript/TypeScript"
     ),
     emoji(
-      "⚡ Develop robust backend APIs and services with Node.js, Express, and cloud infrastructure on AWS"
+      "⚡ Develop AI-driven solutions and agentic AI workflows using OpenRouter, RAG pipelines, LLMs, and multilingual NLP models"
     ),
     emoji(
-      "⚡ Integrate AI/LLM capabilities using LangChain, Ollama, and vector databases like ChromaDB"
+      "⚡ Architect microservices and optimize backend performance with Python, Redis, Socket.io, and Docker"
+    ),
+    emoji(
+      "⚡ Integrate third-party APIs and AWS cloud services for seamless data exchange"
     )
   ],
 
@@ -75,6 +78,10 @@ const skillsSection = {
       fontAwesomeClassname: "fab fa-js"
     },
     {
+      skillName: "Angular",
+      fontAwesomeClassname: "fab fa-angular"
+    },
+    {
       skillName: "Python",
       fontAwesomeClassname: "fab fa-python"
     },
@@ -87,8 +94,28 @@ const skillsSection = {
       fontAwesomeClassname: "fab fa-node"
     },
     {
+      skillName: "npm",
+      fontAwesomeClassname: "fab fa-npm"
+    },
+    {
       skillName: "AWS",
       fontAwesomeClassname: "fab fa-aws"
+    },
+    {
+      skillName: "Docker",
+      fontAwesomeClassname: "fab fa-docker"
+    },
+    {
+      skillName: "Kubernetes",
+      fontAwesomeClassname: "fas fa-dharmachakra"
+    },
+    {
+      skillName: "Helm",
+      fontAwesomeClassname: "fas fa-ship"
+    },
+    {
+      skillName: "Git",
+      fontAwesomeClassname: "fab fa-git-alt"
     },
     {
       skillName: "MongoDB",
@@ -124,16 +151,16 @@ const techStack = {
   viewSkillBars: true,
   experience: [
     {
-      Stack: "Frontend/Design",
+      Stack: "Frontend",
       progressPercentage: "90%"
     },
     {
       Stack: "Backend",
-      progressPercentage: "75%"
+      progressPercentage: "90%"
     },
     {
-      Stack: "AI/ML",
-      progressPercentage: "70%"
+      Stack: "Agentic AI / LLMs & RAG",
+      progressPercentage: "80%"
     }
   ],
   displayCodersrank: false
@@ -145,15 +172,15 @@ const workExperiences = {
   display: true,
   experience: [
     {
-      role: "Senior Software Developer",
+      role: "Lead Software Engineer",
       company: "Ez-XBRL Solutions (EcoActiveTech)",
       companylogo: require("./assets/images/ezxbrlLogo.png"),
       date: "April 2023 – Present",
-      desc: "Remote",
+      desc: "Leading full-stack development and AI-powered automation across ESG reporting and financial data workflows.",
       descBullets: [
-        "Developed an ESG metrics tracking and reporting platform with interactive dashboards, automated data collection, and carbon footprint calculation for sustainability teams",
-        "Integrated LLM-powered features using LangChain, Ollama, and ChromaDB for intelligent document analysis and automated report generation",
-        "Built real-time collaboration features and notification systems using WebSockets and AWS services"
+        "Developed an ESG metrics tracking and reporting platform with interactive dashboards, automated data collection, and carbon-footprint calculations for sustainability teams",
+        "Integrated LLM-powered document analysis and report-generation workflows using LangChain, Ollama, and ChromaDB",
+        "Built real-time collaboration and notification features with WebSockets and AWS services to support coordinated reporting workflows"
       ]
     },
     {
@@ -161,11 +188,11 @@ const workExperiences = {
       company: "Wipro",
       companylogo: require("./assets/images/wiproLogo.png"),
       date: "March 2021 – February 2022",
-      desc: "Remote",
+      desc: "Data analysis, machine-learning pipelines, and backend services for client-facing technology projects.",
       descBullets: [
-        "Performed data analysis and developed visualizations to derive actionable insights for client projects",
-        "Built and maintained ML data pipelines for processing and transforming large datasets",
-        "Developed RESTful APIs and microservices to support application integrations"
+        "Performed data analysis and developed visualizations to turn client datasets into actionable insights",
+        "Built and maintained machine-learning data pipelines for processing, transforming, and validating large datasets",
+        "Developed RESTful APIs and microservices to support integrations between data workflows and client applications"
       ]
     }
   ]
@@ -183,13 +210,41 @@ const openSource = {
 
 const bigProjects = {
   title: "Projects",
-  subtitle: "PERSONAL AND PROFESSIONAL PROJECTS I'VE BUILT",
+  subtitle:
+    "FULL-STACK PRODUCTS, BROWSER EXTENSIONS, AND APPLICATIONS BUILT ACROSS ADTECH, MEDIA, SPORTS, AND PRODUCTIVITY",
   projects: [
+    {
+      image: require("./assets/images/nbaScoresLogo.png"),
+      projectName: "NBA Scores",
+      projectType: "CHROME EXTENSION",
+      projectDesc:
+        "Real-time NBA scores and standings Chrome extension built with React 18, TypeScript, Vite, Manifest V3, TanStack Query, Tailwind CSS, shadcn/ui, and Zod. Includes live scoreboard refresh, detailed box scores, conference standings, favorite-team prioritization, timezone-aware date navigation, persistent light/dark themes, and resilient ESPN API fetching with rate limiting and retries.",
+      footerLink: [
+        {
+          name: "View GitHub Repository",
+          url: "https://github.com/RakshithBhat03/nba-scores"
+        }
+      ]
+    },
+    {
+      image: require("./assets/images/excitelDashboardLogo.png"),
+      projectName: "Excitel Dashboard",
+      projectType: "SELF-HOSTED DASHBOARD",
+      projectDesc:
+        "Self-hosted broadband usage dashboard for Excitel accounts built with React 19, TypeScript, Vite, Tailwind CSS 4, Recharts, Express, PostgreSQL, Bun, and Docker Compose. Imports usage history from the Excitel self-care API through a scheduled worker, then surfaces billing-month trends, daily usage and session charts, searchable sessions, termination-cause and IP insights, PostgreSQL-backed history, rotating backups, and an Nginx-served deployment.",
+      footerLink: [
+        {
+          name: "View GitHub Repository",
+          url: "https://github.com/RakshithBhat03/excitel-dashboard"
+        }
+      ]
+    },
     {
       image: require("./assets/images/nexmoniqLogo.png"),
       projectName: "Nexmoniq",
+      projectType: "FREELANCE PROJECT",
       projectDesc:
-        "Full-stack SaaS AdTech platform built with React 19, TypeScript, and Supabase. Features WebGL shader animations with Three.js for immersive visual experiences.",
+        "Full-stack SaaS AdTech platform that helps publishers and advertisers turn advertising data into actionable monetization insights. Built with React 19, TypeScript, Supabase, and Three.js, combining interactive dashboards, automated analytics, multi-tenant support, and immersive WebGL experiences.",
       footerLink: [
         {
           name: "Visit Website",
@@ -200,11 +255,12 @@ const bigProjects = {
     {
       image: require("./assets/images/clutchvodsLogo.png"),
       projectName: "Clutch VODS",
+      projectType: "PERSONAL PROJECT",
       projectDesc:
-        "NBA video streaming platform built with React, Redux Toolkit, and Tailwind CSS. Features Firebase Authentication and personalized content recommendations.",
+        "NBA-focused video-on-demand platform built with React, React Router v6, Redux Toolkit, Tailwind CSS, React Player, Cloudinary, and Mockbee. Supports category-based discovery, authentication, video playback, likes, watch-later and playlist management, related videos, toast feedback, dark mode, and responsive mobile layouts.",
       footerLink: [
         {
-          name: "View Project",
+          name: "View GitHub Repository",
           url: "https://github.com/RakshithBhat03/clutch-vods"
         }
       ]
@@ -212,37 +268,13 @@ const bigProjects = {
     {
       image: require("./assets/images/buzzerbeaterLogo.png"),
       projectName: "Buzzer Beater",
+      projectType: "PERSONAL PROJECT",
       projectDesc:
-        "Pomodoro timer productivity app built with React, React Router v6, and Context API for state management.",
+        "Task-focused Pomodoro productivity app built with React, React Router v6, Context, Reducer, custom hooks, localStorage, and interval-based timer logic. Lets users create and manage tasks, configure focus, short-break, and long-break modes, pause or reset sessions, and switch themes based on the active timer.",
       footerLink: [
         {
-          name: "View Project",
+          name: "View GitHub Repository",
           url: "https://github.com/RakshithBhat03/buzzer-beater"
-        }
-      ]
-    }
-  ],
-  display: true
-};
-
-// Achievement Section
-// Include certificates, talks etc
-
-const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆"),
-  subtitle: "Certifications and achievements from my learning journey",
-
-  achievementsCards: [
-    {
-      title: "Full Stack Developer Certification",
-      subtitle:
-        "Completed intensive full-stack web development program at neoG Camp covering React, Node.js, and modern web technologies.",
-      image: require("./assets/images/neogLogo.png"),
-      imageAlt: "neoG Camp Logo",
-      footerLink: [
-        {
-          name: "neoG Camp",
-          url: "https://neog.camp/"
         }
       ]
     }
@@ -294,7 +326,7 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My inbox is open for all.",
-  number: "+91-9035216305",
+  number: "9035216305",
   email_address: "rakshith6666@gmail.com"
 };
 
@@ -318,7 +350,6 @@ export {
   workExperiences,
   openSource,
   bigProjects,
-  achievementSection,
   blogSection,
   talkSection,
   podcastSection,
