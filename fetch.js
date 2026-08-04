@@ -38,9 +38,7 @@ if (USE_GITHUB_DATA === "true") {
               name
               description
               forkCount
-              stargazers {
-                totalCount
-              }
+              stargazerCount
               url
               id
               diskUsage
@@ -72,7 +70,11 @@ if (USE_GITHUB_DATA === "true") {
 
     console.log(`statusCode: ${res.statusCode}`);
     if (res.statusCode !== 200) {
-      throw new Error(ERR.requestFailed);
+      console.error(
+        `${ERR.requestFailed} Using the cached profile.json instead.`
+      );
+      res.resume();
+      return;
     }
 
     res.on("data", d => {

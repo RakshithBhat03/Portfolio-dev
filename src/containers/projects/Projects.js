@@ -24,7 +24,13 @@ export default function Projects() {
           throw result;
         })
         .then(response => {
-          setrepoFunction(response.data.user.pinnedItems.edges);
+          const pinnedRepositories = response?.data?.user?.pinnedItems?.edges;
+          if (!Array.isArray(pinnedRepositories)) {
+            throw new Error("GitHub pinned repositories were not returned");
+          }
+          setrepoFunction(
+            pinnedRepositories.filter(repository => repository?.node)
+          );
         })
         .catch(function (error) {
           console.error(
@@ -48,12 +54,7 @@ export default function Projects() {
         <div className="main" id="opensource">
           <h1 className="project-title">Open Source Projects</h1>
           <div className="repo-cards-div-main">
-            {repo.map((v, i) => {
-              if (!v) {
-                console.error(
-                  `Github Object for repository number : ${i} is undefined`
-                );
-              }
+            {repo.map(v => {
               return (
                 <GithubRepoCard repo={v} key={v.node.id} isDark={isDark} />
               );
