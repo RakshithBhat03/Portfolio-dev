@@ -41,7 +41,6 @@ if (USE_GITHUB_DATA === "true") {
               stargazerCount
               url
               id
-              diskUsage
               primaryLanguage {
                 name
                 color
