@@ -7,6 +7,7 @@ import {
   greeting,
   workExperiences,
   skillsSection,
+  openSourceContributions,
   blogSection,
   talkSection,
   resumeSection
@@ -16,6 +17,7 @@ function Header() {
   const {isDark} = useContext(StyleContext);
   const viewExperience = workExperiences.display;
   const viewSkills = skillsSection.display;
+  const viewOpenSource = openSourceContributions.display;
   const viewBlog = blogSection.display;
   const viewTalks = talkSection.display;
   const viewResume = resumeSection.display;
@@ -45,6 +47,11 @@ function Header() {
           {viewExperience && (
             <li>
               <a href="#experience">Work Experiences</a>
+            </li>
+          )}
+          {viewOpenSource && (
+            <li>
+              <a href="#contributions">Open Source</a>
             </li>
           )}
           {viewBlog && (

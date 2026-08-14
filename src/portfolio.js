@@ -206,6 +206,58 @@ const openSource = {
   display: true // Set false to hide this section, defaults to true
 };
 
+// Contributions you have made to other people's open source projects
+
+const openSourceContributions = {
+  title: "Open Source Contributions",
+  subtitle:
+    "PULL REQUESTS I HAVE SHIPPED TO PROJECTS MAINTAINED BY OTHER PEOPLE",
+  contributions: [
+    {
+      repo: "pingdotgg/t3code",
+      repoUrl: "https://github.com/pingdotgg/t3code",
+      title: "fix(web): align the snoozed thread wake icon",
+      description:
+        "Corrected the alignment of the wake icon on snoozed threads so it lines up with the surrounding row content.",
+      status: "Merged",
+      date: "August 2026",
+      url: "https://github.com/pingdotgg/t3code/pull/6215"
+    },
+    {
+      repo: "pingdotgg/t3code",
+      repoUrl: "https://github.com/pingdotgg/t3code",
+      title: "feat(pull-requests): show label descriptions on hover",
+      description:
+        "Surfaced pull request label descriptions in a hover tooltip so reviewers can read what a label means without leaving the list.",
+      status: "Open",
+      date: "August 2026",
+      url: "https://github.com/pingdotgg/t3code/pull/6576"
+    },
+    {
+      repo: "pingdotgg/t3code",
+      repoUrl: "https://github.com/pingdotgg/t3code",
+      title:
+        "fix(web): pull request action menus no longer show duplicate dividers",
+      description:
+        "Removed the duplicate separators that appeared in pull request action menus when adjacent menu groups rendered empty.",
+      status: "Open",
+      date: "August 2026",
+      url: "https://github.com/pingdotgg/t3code/pull/6500"
+    },
+    {
+      repo: "NuvioMedia/NuvioDesktop",
+      repoUrl: "https://github.com/NuvioMedia/NuvioDesktop",
+      title: "fix(desktop): exit macOS fullscreen from a maximized window",
+      description:
+        "Fixed a macOS window state bug where leaving fullscreen from an already maximized window left the app in an inconsistent size.",
+      status: "Open",
+      date: "August 2026",
+      url: "https://github.com/NuvioMedia/NuvioDesktop/pull/327"
+    }
+  ],
+  display: true // Set false to hide this section, defaults to true
+};
+
 // Some big projects you have worked on
 
 const bigProjects = {
@@ -349,6 +401,7 @@ export {
   techStack,
   workExperiences,
   openSource,
+  openSourceContributions,
   bigProjects,
   blogSection,
   talkSection,
